@@ -1,6 +1,6 @@
 # A Nova Era do Rastreamento — landing page
 
-Landing da live **"Além do rastreamento: como transformar a experiência do cliente em um diferencial"** (11ª edição, 16/12, com Gustavo Balsamão Modad, da Webli), publicada em
+Landing da live **"Além do rastreamento: como transformar a experiência do cliente em um diferencial"** (12ª edição, 16/12, com Gustavo Balsamão Modad, da Webli), publicada em
 https://anovaeradorastreamento.com.br.
 
 Feita em [Astro](https://astro.build), com estilos inline em cada página e Tailwind CSS v4
