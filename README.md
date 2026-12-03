@@ -67,7 +67,7 @@ O Meta Pixel é carregado em `src/components/BaseHead.astro`, que toda página d
 | Convidadas (nome, cargo, foto) | array `convidadas` em `index.astro` |
 | Cor do mês (dezembro: preto e branco) | bloco `:root` no fim de `index.astro` e no topo de `obrigado.astro` (`--brand*`, `--brand-ink` = cor do texto dos botões) |
 | Logo do mês | `/logo-nova-era-cromo.png` (P&B), `-roxo`, `-rosa`, `-laranja` em `public/` |
-| Link da transmissão no YouTube | bloco TRANSMISSÃO em `index.astro` (marcado com TODO) |
+| Link da transmissão no YouTube | bloco TRANSMISSÃO em `index.astro` |
 | Link do grupo do WhatsApp | `WHATSAPP_GROUP` em `obrigado.astro` |
 | Imagem de compartilhamento (OG) | `src/components/BaseHead.astro` |
 
