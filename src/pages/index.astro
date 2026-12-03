@@ -1,46 +1,46 @@
 ---
 import BaseHead from "../components/BaseHead.astro";
 
-const title = "Como começar a vender seguros na sua central | Live com Rodrigo Menezes (PROO)";
-const description = "Live gratuita e online para donos de central de rastreamento: como transformar a base que você já monitora em uma segunda receita com seguro auto. Quarta-feira, 25 de novembro, às 16h30.";
+const title = "Além do rastreamento: como transformar a experiência do cliente em um diferencial | Live com Gustavo Balsamão Modad (Webli)";
+const description = "Live gratuita e online para centrais de rastreamento: como fazer da experiência do cliente, da instalação ao dia do roubo, o motivo de ele ficar na sua base. Quarta-feira, 16 de dezembro, às 16h30.";
 
 const publico = [
   {
     titulo: "Donos e diretores de centrais de rastreamento",
-    texto: "Querem uma segunda receita sobre a base que já monitoram, sem desmontar a operação.",
+    texto: "Querem parar de disputar cliente só no preço e segurar a base que já pagou para conquistar.",
     icone: '<path d="M4 21V8a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v13M14 21v-9a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v9"/><path d="M9 21v-4h2v4M2 21h20"/>',
   },
   {
-    titulo: "Gestores comerciais e de relacionamento",
-    texto: "Vão definir quem vende, para qual parte da base e como fica a comissão.",
-    icone: '<path d="M3 3v18h18"/><path d="M7 15l4-5 3 3 5-7"/>',
+    titulo: "Gestores de atendimento, pós-venda e relacionamento",
+    texto: "Respondem pelo cliente da instalação à renovação e precisam de processo, não de improviso.",
+    icone: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/>',
   },
   {
-    titulo: "Equipes de atendimento e pós-venda",
-    texto: "Precisam explicar ao cliente a diferença entre seguro e proteção veicular e atender no sinistro.",
+    titulo: "Equipes de monitoramento e pronta resposta",
+    texto: "Estão na linha de frente quando o cliente mais precisa: no alerta, no roubo e na recuperação.",
     icone: '<path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/>',
   },
 ];
 
 const aprendizados = [
-  "Por que a central é um canal natural para o seguro auto",
-  "Seguro e proteção veicular: a diferença que o seu cliente precisa ouvir de você",
-  "Quem pode vender e como a central se enquadra: corretor, representante ou parceria",
-  "Como encontrar, na base que você já monitora, quem é cliente de seguro",
-  "Quem vende na central: equipe atual, vendedor dedicado ou indicação",
-  "Comissão, recorrência e o que muda na retenção do cliente do rastreamento",
-  "Os erros que queimam a central com o cliente na primeira oferta",
+  "Por que o rastreador virou commodity e a experiência passou a decidir quem fica na base",
+  "Os pontos da jornada em que a central mais perde cliente: venda, instalação, suporte e sinistro",
+  "Como fazer do dia do roubo uma prova de valor, e não o motivo do cancelamento",
+  "Atendimento que resolve: tempo de resposta, canais e o que medir na operação",
+  "O que o cliente precisa viver nos primeiros 30 dias para não cancelar no primeiro boleto",
+  "Como usar os dados da própria operação para agir antes da reclamação chegar",
+  "Como transformar cliente satisfeito em renovação e indicação",
 ];
 
 // Fotos em /public. Se o arquivo não existir, aparecem as iniciais no lugar.
 const convidados = [
   {
-    nome: "Rodrigo Menezes",
-    iniciais: "RM",
-    foto: "/rodrigo-menezes.jpg",
-    posicao: "50% 18%",
-    cargo: "Sócio Fundador | PROO Comercial e PROO Seguros",
-    bio: "Abre o caminho do zero ao primeiro contrato: como a central se enquadra para vender seguro, quem vende na equipe e como funciona a comissão.",
+    nome: "Gustavo Balsamão Modad",
+    iniciais: "GB",
+    foto: "/gustavo-balsamao.jpg",
+    posicao: "50% 14%",
+    cargo: "Diretor de Operações | Webli",
+    bio: "Convidado da 11ª edição da Nova Era para falar sobre como a experiência do cliente se torna um diferencial para a central de rastreamento.",
   },
 ];
 ---
@@ -51,7 +51,7 @@ const convidados = [
     <BaseHead title={title} description={description} />
   </head>
 
-  <body style="background-color: #070710; color: #ffffff; min-height: 100vh; font-family: Inter, sans-serif;">
+  <body style="background-color: #000000; color: #ffffff; min-height: 100vh; font-family: Inter, sans-serif;">
 
     <!-- Fundo gradiente da marca -->
     <div style="position: fixed; inset: 0; z-index: 0; pointer-events: none;">
@@ -65,7 +65,7 @@ const convidados = [
         <!-- ===== LOGO ===== -->
         <div class="reveal" style="text-align: center; padding: clamp(26px, 7vw, 36px) 0 clamp(18px, 5vw, 24px); transition-delay: 0ms;">
           <img
-            src="/logo-nova-era-roxo.png"
+            src="/logo-nova-era-cromo.png"
             alt="A Nova Era do Rastreamento Veicular"
             width="640"
             height="632"
@@ -77,26 +77,27 @@ const convidados = [
         <!-- ===== BADGE EDIÇÃO ===== -->
         <div class="reveal" style="text-align: center; margin-bottom: clamp(16px, 5vw, 24px); transition-delay: 90ms;">
           <span class="badge-pulse" style="display: inline-flex; align-items: center; gap: 6px; background: rgba(var(--brand-rgb),0.12); border: 1px solid rgba(var(--brand-rgb),0.35); border-radius: 9999px; padding: 5px 14px; font-size: 11px; font-weight: 700; color: var(--brand-soft); letter-spacing: 0.06em; text-transform: uppercase;">
-            Live Exclusiva — 10ª Edição
+            Live Exclusiva — 11ª Edição
           </span>
         </div>
 
         <!-- ===== TÍTULO ===== -->
         <div class="reveal" style="text-align: center; margin-bottom: clamp(14px, 4vw, 20px); transition-delay: 180ms;">
           <h1 style="font-size: clamp(22px, 6vw, 36px); font-weight: 900; line-height: 1.25; color: #ffffff; margin: 0; word-break: break-word; text-wrap: balance;">
-            Como começar a vender seguros
-            <span style="color: var(--brand-soft); display: inline;">na sua central</span>
+            <span style="display: block; font-size: 0.55em; font-weight: 800; letter-spacing: 0.08em; color: var(--brand-muted); margin-bottom: 6px;">ALÉM DO RASTREAMENTO</span>
+            Como transformar a experiência do cliente
+            <span style="color: var(--brand-soft); display: inline;">em um diferencial</span>
           </h1>
           <p style="font-size: clamp(14px, 3.6vw, 17px); font-weight: 800; line-height: 1.4; color: #e5e7eb; margin: 10px 0 0 0; text-wrap: balance;">
-            Do zero ao primeiro contrato, com Rodrigo Menezes, sócio fundador da PROO
+            Com Gustavo Balsamão Modad, diretor de operações da Webli
           </p>
         </div>
 
         <!-- ===== SUBTÍTULO ===== -->
         <div class="reveal" style="text-align: center; margin-bottom: clamp(20px, 6vw, 28px); transition-delay: 270ms;">
           <p style="font-size: clamp(14px, 3.8vw, 16px); color: #9ca3af; line-height: 1.65; margin: 0; text-wrap: pretty;">
-            A sua central já tem o que todo vendedor de seguro procura: veículo identificado, cliente pagando todo mês e uma relação que se renova a cada mensalidade.
-            <strong style="color: #e5e7eb;">Veja como transformar essa base em uma segunda receita sem desmontar a operação.</strong>
+            Rastreador, hoje, todo mundo instala. O que segura o cliente na sua base é o que acontece entre a instalação e a renovação: o primeiro contato, o suporte que resolve e a resposta no dia do roubo.
+            <strong style="color: #e5e7eb;">Veja como fazer da experiência o motivo de o cliente ficar, renovar e indicar.</strong>
           </p>
         </div>
 
@@ -104,7 +105,7 @@ const convidados = [
         <div class="reveal" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: clamp(14px, 4vw, 20px); transition-delay: 360ms;">
           <div style="display: flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 10px; padding: 10px clamp(12px, 4vw, 16px);">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-            <span style="font-size: 13px; color: #d1d5db;">Quarta, <strong style="color: #ffffff;">25/11</strong></span>
+            <span style="font-size: 13px; color: #d1d5db;">Quarta, <strong style="color: #ffffff;">16/12</strong></span>
           </div>
           <div style="display: flex; align-items: center; gap: 8px; background: rgba(var(--brand-rgb),0.1); border: 1px solid rgba(var(--brand-rgb),0.3); border-radius: 10px; padding: 10px clamp(12px, 4vw, 16px);">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" style="color: var(--brand-soft);" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
@@ -114,7 +115,7 @@ const convidados = [
 
         <!-- ===== TRANSMISSÃO ===== -->
         <div class="reveal" style="display: flex; justify-content: center; margin-bottom: clamp(28px, 8vw, 40px); transition-delay: 400ms;">
-          <a href="https://www.youtube.com/live/dCkaku6k7Zs" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 9999px; padding: 8px 16px; text-decoration: none;">
+                    <a href="https://www.youtube.com/live/D1ci3i2XwTY" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 9999px; padding: 8px 16px; text-decoration: none;">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="#ff0033" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.12-2.13C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.52A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.12 2.13c1.88.52 9.38.52 9.38.52s7.5 0 9.38-.52a3 3 0 0 0 2.12-2.13A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8z"/><path d="M9.6 15.6 15.8 12 9.6 8.4z" fill="#ffffff"/></svg>
             <span style="font-size: 12px; font-weight: 700; color: #d1d5db; letter-spacing: 0.03em;">Ao vivo e gratuito no YouTube</span>
           </a>
@@ -168,7 +169,7 @@ const convidados = [
             id="btn-submit"
             type="button"
             class="btn-brand"
-            style="width: 100%; padding: 15px; background: linear-gradient(135deg, var(--brand), var(--brand-deep)); border: none; border-radius: 10px; color: #ffffff; font-size: clamp(13px, 3.6vw, 15px); font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; white-space: nowrap; box-shadow: 0 4px 20px rgba(var(--brand-glow),0.3);">
+            style="width: 100%; padding: 15px; background: linear-gradient(135deg, var(--brand), var(--brand-deep)); border: none; border-radius: 10px; color: var(--brand-ink); font-size: clamp(13px, 3.6vw, 15px); font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; white-space: nowrap; box-shadow: 0 4px 20px rgba(var(--brand-glow),0.18);">
             GARANTIR MINHA VAGA →
           </button>
 
@@ -235,7 +236,7 @@ const convidados = [
                     onerror="this.closest('.photo-slot').classList.add('photo-missing'); this.remove();"
                     style={`width: 100%; height: 100%; display: block; object-fit: cover; object-position: ${c.posicao};`}
                   />
-                  <div style="position: absolute; inset: 0px; background: linear-gradient(transparent 60%, rgb(7,7,16) 100%); pointer-events: none;"></div>
+                  <div style="position: absolute; inset: 0px; background: linear-gradient(transparent 60%, rgb(0,0,0) 100%); pointer-events: none;"></div>
                 </div>
                 <div style="padding: 18px 18px 20px;">
                   <h3 style="font-size: 17px; font-weight: 900; color: #ffffff; margin: 0 0 4px 0;">{c.nome}</h3>
@@ -261,7 +262,7 @@ const convidados = [
                 loading="lazy"
                 style="width: 100%; height: 100%; display: block; object-fit: cover; object-position: 68% 38%;"
               />
-              <div style="position: absolute; inset: 0px; background: linear-gradient(transparent 60%, rgb(7,7,16) 100%);"></div>
+              <div style="position: absolute; inset: 0px; background: linear-gradient(transparent 60%, rgb(0,0,0) 100%);"></div>
             </div>
             <div style="padding: 20px 20px 22px;">
               <h3 style="font-size: 18px; font-weight: 900; color: #ffffff; margin: 0 0 4px 0;">Vinicius Costa</h3>
@@ -296,7 +297,7 @@ const convidados = [
             id="btn-scroll-form"
             type="button"
             class="btn-brand"
-            style="width: 100%; padding: 16px; background: linear-gradient(135deg, var(--brand), var(--brand-deep)); border: none; border-radius: 10px; color: #ffffff; font-size: clamp(13px, 3.6vw, 15px); font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; white-space: nowrap; box-shadow: 0 4px 20px rgba(var(--brand-glow),0.3);">
+            style="width: 100%; padding: 16px; background: linear-gradient(135deg, var(--brand), var(--brand-deep)); border: none; border-radius: 10px; color: var(--brand-ink); font-size: clamp(13px, 3.6vw, 15px); font-weight: 900; letter-spacing: 0.04em; text-transform: uppercase; cursor: pointer; white-space: nowrap; box-shadow: 0 4px 20px rgba(var(--brand-glow),0.18);">
             QUERO MINHA VAGA →
           </button>
         </div>
@@ -314,13 +315,17 @@ const convidados = [
     <!-- Paleta global: precisa ficar fora do escopo do Astro para valer nos style inline -->
     <style is:inline>
       :root {
-        /* Cor de referência da marca: roxo (live de 25/11) */
-        --brand: #8b00e8;
-        --brand-deep: #5a0099;
-        --brand-soft: #b266ff;
-        --brand-rgb: 178, 102, 255;
-        --brand-glow: 139, 0, 232;
+        /* Paleta do mês: preto e branco (live de 16/12) */
+        --brand: #ffffff;
+        --brand-deep: #c9ccd2;
+        --brand-soft: #ffffff;
+        --brand-muted: #c9ccd2;
+        --brand-ink: #000000;
+        --brand-rgb: 238, 240, 243;
+        --brand-glow: 255, 255, 255;
       }
+      /* Mês preto e branco: fotos também em P&B (apague esta linha no próximo mês) */
+      .photo-zoom { filter: grayscale(1); }
     </style>
 
     <style is:inline>
@@ -365,7 +370,7 @@ const convidados = [
       }
 
       @keyframes ctaGlow {
-        0%, 100% { box-shadow: 0 4px 20px rgba(var(--brand-glow),0.3); }
+        0%, 100% { box-shadow: 0 4px 20px rgba(var(--brand-glow),0.18); }
         50% { box-shadow: 0 4px 28px rgba(var(--brand-glow),0.5); }
       }
 
