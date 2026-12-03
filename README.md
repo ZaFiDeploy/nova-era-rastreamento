@@ -1,6 +1,6 @@
 # A Nova Era do Rastreamento — landing page
 
-Landing da live **"Como começar a vender seguros na sua central"** (10ª edição, 25/11), publicada em
+Landing da live **"Além do rastreamento: como transformar a experiência do cliente em um diferencial"** (11ª edição, 16/12, com Gustavo Balsamão Modad, da Webli), publicada em
 https://anovaeradorastreamento.com.br.
 
 Feita em [Astro](https://astro.build), com estilos inline em cada página e Tailwind CSS v4
@@ -65,7 +65,9 @@ O Meta Pixel é carregado em `src/components/BaseHead.astro`, que toda página d
 | Título, data, horário, edição | `src/pages/index.astro` |
 | "Para quem é" e "Você vai aprender" | arrays `publico` e `aprendizados` no topo de `index.astro` |
 | Convidadas (nome, cargo, foto) | array `convidadas` em `index.astro` |
-| Cor da marca (roxo) | bloco `:root` no fim de `index.astro` (`--brand*`) |
+| Cor do mês (dezembro: preto e branco) | bloco `:root` no fim de `index.astro` e no topo de `obrigado.astro` (`--brand*`, `--brand-ink` = cor do texto dos botões) |
+| Logo do mês | `/logo-nova-era-cromo.png` (P&B), `-roxo`, `-rosa`, `-laranja` em `public/` |
+| Link da transmissão no YouTube | bloco TRANSMISSÃO em `index.astro` (marcado com TODO) |
 | Link do grupo do WhatsApp | `WHATSAPP_GROUP` em `obrigado.astro` |
 | Imagem de compartilhamento (OG) | `src/components/BaseHead.astro` |
 
